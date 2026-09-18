@@ -313,7 +313,7 @@
         "code_repo_id": null,
         "repo_branch": "main",
         "ui_schema": {},
-        "icon_url": null,
+        "icon_url": "https://cdn.jsdelivr.net/gh/getdoover/app-icons@f6ca20eca2c2d1e05184cb06bf6fee951bba40e7/icons/m2mone.png",
         "banner_url": null,
         "staging_config": {},
         "build_widget_command": null,
